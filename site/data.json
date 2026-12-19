@@ -23,7 +23,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 170,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "ieeetcc-2026",
@@ -49,7 +49,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 170,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "tifs-2026",
@@ -75,7 +75,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 160,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "dcc-2026",
@@ -101,7 +101,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 160,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "tops-2026",
@@ -127,7 +127,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 160,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "csur-2026",
@@ -153,7 +153,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 160,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "ins-2026",
@@ -179,7 +179,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 160,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "crypto-2026",
@@ -205,7 +205,7 @@
     "location": "Santa Barbara, CA, USA",
     "acceptance_rate": 15,
     "priority_score": 150,
-    "days_until_deadline": -306
+    "days_until_deadline": -307
   },
   {
     "id": "compsec-2026",
@@ -230,7 +230,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "ieeesp-mag-2026",
@@ -255,7 +255,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "tnse-2026",
@@ -280,7 +280,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "comst-2026",
@@ -305,7 +305,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "tcps-2026",
@@ -329,7 +329,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "iotj-2026",
@@ -354,7 +354,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "fgcs-2026",
@@ -378,7 +378,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "jisa-2026",
@@ -403,7 +403,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "comnet-2026",
@@ -427,7 +427,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "tmc-2026",
@@ -452,7 +452,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "tosn-2026",
@@ -477,7 +477,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "adhoc-2026",
@@ -501,7 +501,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "ieeecomm-2026",
@@ -525,7 +525,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 145,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "ccs-2026",
@@ -551,7 +551,7 @@
     "location": "The Hague, Netherlands",
     "acceptance_rate": 15,
     "priority_score": 140,
-    "days_until_deadline": -233
+    "days_until_deadline": -234
   },
   {
     "id": "eurocrypt-2026",
@@ -576,7 +576,7 @@
     "location": "Vienna, Austria",
     "acceptance_rate": 15,
     "priority_score": 140,
-    "days_until_deadline": -64
+    "days_until_deadline": -65
   },
   {
     "id": "tcc-2026",
@@ -601,7 +601,7 @@
     "location": "To be announced",
     "acceptance_rate": 15,
     "priority_score": 140,
-    "days_until_deadline": 13
+    "days_until_deadline": 12
   },
   {
     "id": "ches-2026",
@@ -627,7 +627,7 @@
     "location": "Taipei, Taiwan",
     "acceptance_rate": 15,
     "priority_score": 140,
-    "days_until_deadline": -156
+    "days_until_deadline": -157
   },
   {
     "id": "joc-si-mpc-2026",
@@ -651,7 +651,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 135,
-    "days_until_deadline": -140
+    "days_until_deadline": -141
   },
   {
     "id": "sp-2026",
@@ -677,7 +677,7 @@
     "location": "San Francisco, CA, USA",
     "acceptance_rate": 15,
     "priority_score": 130,
-    "days_until_deadline": -200
+    "days_until_deadline": -201
   },
   {
     "id": "usenix-security-2026",
@@ -703,7 +703,7 @@
     "location": "Vancouver, BC, Canada",
     "acceptance_rate": 15,
     "priority_score": 130,
-    "days_until_deadline": -212
+    "days_until_deadline": -213
   },
   {
     "id": "fc-2026",
@@ -728,7 +728,7 @@
     "location": "Curaçao",
     "acceptance_rate": 22,
     "priority_score": 120,
-    "days_until_deadline": -94
+    "days_until_deadline": -95
   },
   {
     "id": "asiacrypt-2026",
@@ -754,7 +754,7 @@
     "location": "Tokyo, Japan",
     "acceptance_rate": 22,
     "priority_score": 120,
-    "days_until_deadline": -171
+    "days_until_deadline": -172
   },
   {
     "id": "tifs-si-pqc-2026",
@@ -779,7 +779,7 @@
     "location": "Online",
     "acceptance_rate": 25,
     "priority_score": 120,
-    "days_until_deadline": -79
+    "days_until_deadline": -80
   },
   {
     "id": "mobicom-2026",
@@ -804,7 +804,7 @@
     "location": "Sydney, Australia",
     "acceptance_rate": 15,
     "priority_score": 115,
-    "days_until_deadline": -125
+    "days_until_deadline": -126
   },
   {
     "id": "infocom-2027",
@@ -829,7 +829,7 @@
     "location": "Honolulu, Hawaii, USA",
     "acceptance_rate": null,
     "priority_score": 115,
-    "days_until_deadline": -146
+    "days_until_deadline": -147
   },
   {
     "id": "ndss-2027",
@@ -854,7 +854,7 @@
     "location": "San Diego, CA, USA",
     "acceptance_rate": 15,
     "priority_score": 115,
-    "days_until_deadline": -186
+    "days_until_deadline": -187
   },
   {
     "id": "iros-2026",
@@ -880,7 +880,7 @@
     "location": "Abu Dhabi, UAE",
     "acceptance_rate": 45,
     "priority_score": 115,
-    "days_until_deadline": -278
+    "days_until_deadline": -279
   },
   {
     "id": "icra-2026",
@@ -906,7 +906,7 @@
     "location": "Philadelphia, PA, USA",
     "acceptance_rate": 42,
     "priority_score": 115,
-    "days_until_deadline": -459
+    "days_until_deadline": -460
   },
   {
     "id": "esorics-2026",
@@ -932,7 +932,7 @@
     "location": "Rome, Italy",
     "acceptance_rate": 22,
     "priority_score": 110,
-    "days_until_deadline": -241
+    "days_until_deadline": -242
   },
   {
     "id": "pkc-2027",
@@ -957,7 +957,7 @@
     "location": "Amsterdam, Netherlands",
     "acceptance_rate": 22,
     "priority_score": 110,
-    "days_until_deadline": -64
+    "days_until_deadline": -65
   },
   {
     "id": "ctrsa-2027",
@@ -982,7 +982,7 @@
     "location": "San Francisco, CA, USA",
     "acceptance_rate": 22,
     "priority_score": 110,
-    "days_until_deadline": -94
+    "days_until_deadline": -95
   },
   {
     "id": "csf-2026",
@@ -1008,7 +1008,7 @@
     "location": "Pittsburgh, PA, USA",
     "acceptance_rate": 22,
     "priority_score": 110,
-    "days_until_deadline": -231
+    "days_until_deadline": -232
   },
   {
     "id": "pets-2026-4",
@@ -1034,7 +1034,7 @@
     "location": "Zurich, Switzerland",
     "acceptance_rate": 22,
     "priority_score": 110,
-    "days_until_deadline": -109
+    "days_until_deadline": -110
   },
   {
     "id": "acisp-2026",
@@ -1060,7 +1060,7 @@
     "location": "Melbourne, Australia",
     "acceptance_rate": 22,
     "priority_score": 110,
-    "days_until_deadline": -273
+    "days_until_deadline": -274
   },
   {
     "id": "acsac-2026",
@@ -1085,7 +1085,7 @@
     "location": "Austin, TX, USA",
     "acceptance_rate": 22,
     "priority_score": 95,
-    "days_until_deadline": -200
+    "days_until_deadline": -201
   },
   {
     "id": "raid-2026",
@@ -1110,7 +1110,7 @@
     "location": "Paris, France",
     "acceptance_rate": 22,
     "priority_score": 95,
-    "days_until_deadline": -232
+    "days_until_deadline": -233
   },
   {
     "id": "soups-2026",
@@ -1135,7 +1135,7 @@
     "location": "Philadelphia, PA, USA",
     "acceptance_rate": 22,
     "priority_score": 95,
-    "days_until_deadline": -278
+    "days_until_deadline": -279
   },
   {
     "id": "dimva-2026",
@@ -1160,7 +1160,7 @@
     "location": "Bonn, Germany",
     "acceptance_rate": 22,
     "priority_score": 95,
-    "days_until_deadline": -262
+    "days_until_deadline": -263
   },
   {
     "id": "isc-2026",
@@ -1185,7 +1185,7 @@
     "location": "Hong Kong",
     "acceptance_rate": 22,
     "priority_score": 95,
-    "days_until_deadline": -217
+    "days_until_deadline": -218
   },
   {
     "id": "wisec-2026",
@@ -1210,7 +1210,7 @@
     "location": "Seoul, South Korea",
     "acceptance_rate": 22,
     "priority_score": 95,
-    "days_until_deadline": -292
+    "days_until_deadline": -293
   },
   {
     "id": "sacmat-2026",
@@ -1235,7 +1235,7 @@
     "location": "Washington, DC, USA",
     "acceptance_rate": 22,
     "priority_score": 95,
-    "days_until_deadline": -261
+    "days_until_deadline": -262
   },
   {
     "id": "cns-2026",
@@ -1260,7 +1260,7 @@
     "location": "Boston, MA, USA",
     "acceptance_rate": 22,
     "priority_score": 95,
-    "days_until_deadline": -247
+    "days_until_deadline": -248
   },
   {
     "id": "securecomm-2026",
@@ -1285,7 +1285,7 @@
     "location": "Singapore",
     "acceptance_rate": 22,
     "priority_score": 95,
-    "days_until_deadline": -171
+    "days_until_deadline": -172
   },
   {
     "id": "trustcom-2026",
@@ -1310,7 +1310,7 @@
     "location": "Dubai, UAE",
     "acceptance_rate": 22,
     "priority_score": 95,
-    "days_until_deadline": -170
+    "days_until_deadline": -171
   },
   {
     "id": "secrypt-2026",
@@ -1336,7 +1336,7 @@
     "location": "Porto, Portugal",
     "acceptance_rate": 28,
     "priority_score": 90,
-    "days_until_deadline": -242
+    "days_until_deadline": -243
   },
   {
     "id": "dsrt-2026",
@@ -1360,7 +1360,7 @@
     "location": "London, UK",
     "acceptance_rate": 28,
     "priority_score": 75,
-    "days_until_deadline": -156
+    "days_until_deadline": -157
   },
   {
     "id": "milcom-2026",
@@ -1386,6 +1386,6 @@
     "location": "Washington, DC, USA",
     "acceptance_rate": 30,
     "priority_score": 75,
-    "days_until_deadline": -186
+    "days_until_deadline": -187
   }
 ]
