@@ -109,7 +109,7 @@
       "secure computation foundations"
     ],
     "deadline": "2026-12-31",
-    "status": "upcoming",
+    "status": "closed",
     "official_url": "https://www.iacr.org/meetings/tcc/",
     "source_url": "https://www.iacr.org/meetings/tcc/",
     "last_checked": "2026-04-12",
@@ -155,7 +155,7 @@
       "security"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://www.computer.org/csdl/journal/tq",
     "source_url": "https://www.computer.org/csdl/journal/tq",
     "last_checked": "2026-03-28",
@@ -761,7 +761,7 @@
       "privacy"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206",
     "source_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206",
     "last_checked": "2026-03-28",
@@ -785,7 +785,7 @@
       "theoretical cryptography"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://www.springer.com/journal/10623",
     "source_url": "https://www.springer.com/journal/10623",
     "last_checked": "2026-03-28",
@@ -808,7 +808,7 @@
       "applied security"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://www.journals.elsevier.com/computers-and-security",
     "source_url": "https://www.journals.elsevier.com/computers-and-security",
     "last_checked": "2026-03-28",
@@ -831,7 +831,7 @@
       "security trends"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://www.computer.org/csdl/magazine/sp",
     "source_url": "https://www.computer.org/csdl/magazine/sp",
     "last_checked": "2026-03-28",
@@ -855,7 +855,7 @@
       "cryptography"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://dl.acm.org/journal/tops",
     "source_url": "https://dl.acm.org/journal/tops",
     "last_checked": "2026-03-28",
@@ -878,7 +878,7 @@
       "security"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6488902",
     "source_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6488902",
     "last_checked": "2026-03-28",
@@ -902,7 +902,7 @@
       "survey papers"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://dl.acm.org/journal/csur",
     "source_url": "https://dl.acm.org/journal/csur",
     "last_checked": "2026-03-28",
@@ -948,7 +948,7 @@
       "security tutorials"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9739",
     "source_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9739",
     "last_checked": "2026-03-28",
@@ -970,7 +970,7 @@
       "embedded systems security"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://dl.acm.org/journal/tcps",
     "source_url": "https://dl.acm.org/journal/tcps",
     "last_checked": "2026-03-28",
@@ -993,7 +993,7 @@
       "privacy"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6488907",
     "source_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6488907",
     "last_checked": "2026-03-28",
@@ -1017,7 +1017,7 @@
       "privacy"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://www.journals.elsevier.com/information-sciences",
     "source_url": "https://www.journals.elsevier.com/information-sciences",
     "last_checked": "2026-03-28",
@@ -1039,7 +1039,7 @@
       "network security"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://www.journals.elsevier.com/future-generation-computer-systems",
     "source_url": "https://www.journals.elsevier.com/future-generation-computer-systems",
     "last_checked": "2026-03-28",
@@ -1062,7 +1062,7 @@
       "cybersecurity"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://www.journals.elsevier.com/journal-of-information-security-and-applications",
     "source_url": "https://www.journals.elsevier.com/journal-of-information-security-and-applications",
     "last_checked": "2026-03-28",
@@ -1084,7 +1084,7 @@
       "protocol security"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://www.journals.elsevier.com/computer-networks",
     "source_url": "https://www.journals.elsevier.com/computer-networks",
     "last_checked": "2026-03-28",
@@ -1107,7 +1107,7 @@
       "privacy"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7755",
     "source_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7755",
     "last_checked": "2026-03-28",
@@ -1130,7 +1130,7 @@
       "privacy"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://dl.acm.org/journal/tosn",
     "source_url": "https://dl.acm.org/journal/tosn",
     "last_checked": "2026-03-28",
@@ -1152,7 +1152,7 @@
       "mobile security"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://www.journals.elsevier.com/ad-hoc-networks",
     "source_url": "https://www.journals.elsevier.com/ad-hoc-networks",
     "last_checked": "2026-03-28",
@@ -1174,7 +1174,7 @@
       "mobile security"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7742",
     "source_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7742",
     "last_checked": "2026-03-28",
@@ -1198,7 +1198,7 @@
       "distributed security"
     ],
     "deadline": "2026-12-31",
-    "status": "open",
+    "status": "closed",
     "official_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6245519",
     "source_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6245519",
     "last_checked": "2026-03-28",
